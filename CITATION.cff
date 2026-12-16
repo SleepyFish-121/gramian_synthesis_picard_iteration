@@ -1,0 +1,47 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the paper below."
+title: "nonlinear_gramian_synthesis"
+license: MIT
+preferred-citation:
+  type: article
+  title: "Scalable iterative Gramian synthesis for control-affine systems"
+  authors:
+    - family-names: Yu
+      given-names: Zongxi
+      orcid: "https://orcid.org/0009-0001-7016-0013"
+    - family-names: Tamekue
+      given-names: Cyprien
+    - family-names: Chen
+      given-names: Ruiqi
+    - family-names: Ching
+      given-names: ShiNung
+  year: 2026
+  doi: "10.48550/arXiv.2605.19003"
+  identifiers:
+    - type: other
+      value: "arXiv:2605.19003"
+  url: "https://arxiv.org/abs/2605.19003"
+references:
+  - type: article
+    title: "Control analysis and synthesis for general control-affine systems"
+    authors:
+      - family-names: Tamekue
+        given-names: Cyprien
+      - family-names: Ching
+        given-names: ShiNung
+    year: 2025
+    doi: "10.48550/arXiv.2503.05606"
+    url: "https://arxiv.org/abs/2503.05606"
+  - type: article
+    title: "Minimum-energy control for control-affine systems"
+    authors:
+      - family-names: Tamekue
+        given-names: Cyprien
+      - family-names: Yu
+        given-names: Zongxi
+        orcid: "https://orcid.org/0009-0001-7016-0013"
+      - family-names: Ching
+        given-names: ShiNung
+    year: 2026
+    doi: "10.48550/arXiv.2603.17933"
+    url: "https://arxiv.org/abs/2603.17933"

@@ -1,0 +1,19 @@
+name: nonlinear_gramian_synthesis
+
+channels:
+  - conda-forge
+
+dependencies:
+  - python=3.13
+  - pip
+  - numpy
+  - scipy
+  - matplotlib
+  - scikit-learn
+  - jupyterlab
+  - pip:
+      - jax>=0.8
+      - diffrax>=0.7
+      - equinox>=0.13
+      - jaxtyping>=0.3
+      - quadax>=0.2
